@@ -1,0 +1,24 @@
+{
+	"required": true,
+	"package": "spookipup.uniquemobs.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"AncientCityNaturalSpawnMixin",
+		"accessor.TrialSpawnerAccessor",
+		"DungeonSpawnerMixin",
+		"FortressNaturalSpawnMixin",
+		"FortressSpawnerMixin",
+		"HoglinAiMixin",
+		"MineshaftSpawnerMixin",
+		"TrialSpawnerPlacementMixin",
+		"PiglinSensorMixin",
+		"BrandMarkDeathMixin",
+		"VariantBlazeParticleMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
